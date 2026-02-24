@@ -2,6 +2,14 @@
 
 A single-file developer interface for the Anthropic Claude API. Open `index.html` in your browser and start prompting — no build step, no dependencies.
 
+## Table of Contents
+
+- [Features](#features)
+- [Models](#models)
+- [Usage](#usage)
+- [Notes](#notes)
+- [License](#license)
+
 ## Features
 
 - **Streaming responses** — real-time token output with live metrics (tokens/sec)
